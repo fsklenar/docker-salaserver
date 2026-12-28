@@ -25,6 +25,7 @@ fi
 cd /srv/data/docker
 #Munin/runit.sh
 Nginx/runit.sh
+NodeExporter/runit.sh
 ##END containers
 
 #logger "RUNALL: port forward at `date`" 

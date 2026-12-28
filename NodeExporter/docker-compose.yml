@@ -1,0 +1,11 @@
+services:
+  node-exporter:
+    image: quay.io/prometheus/node-exporter:latest  # pin a version for real use
+    container_name: node-exporter
+    network_mode: host
+    pid: host
+    volumes:
+      - /:/host:ro,rslave
+    command:
+      - --path.rootfs=/host
+    restart: unless-stopped
